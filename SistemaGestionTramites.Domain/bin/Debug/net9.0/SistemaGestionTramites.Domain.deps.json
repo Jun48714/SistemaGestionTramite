@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "SistemaGestionTramites.Domain/1.0.0": {
+        "runtime": {
+          "SistemaGestionTramites.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SistemaGestionTramites.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

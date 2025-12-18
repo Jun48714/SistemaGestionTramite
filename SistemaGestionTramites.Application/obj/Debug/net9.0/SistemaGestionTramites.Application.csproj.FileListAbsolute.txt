@@ -1,0 +1,35 @@
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/bin/Debug/net9.0/SistemaGestionTramites.Application.deps.json
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/bin/Debug/net9.0/SistemaGestionTramites.Application.dll
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/bin/Debug/net9.0/SistemaGestionTramites.Application.pdb
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/bin/Debug/net9.0/SistemaGestionTramites.Domain.dll
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/bin/Debug/net9.0/SistemaGestionTramites.Domain.pdb
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/obj/Debug/net9.0/SistemaGestionTramites.Application.csproj.AssemblyReference.cache
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/obj/Debug/net9.0/SistemaGestionTramites.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/obj/Debug/net9.0/SistemaGestionTramites.Application.AssemblyInfoInputs.cache
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/obj/Debug/net9.0/SistemaGestionTramites.Application.AssemblyInfo.cs
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/obj/Debug/net9.0/SistemaGestionTramites.Application.csproj.CoreCompileInputs.cache
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/obj/Debug/net9.0/SistemaG.B0B084BC.Up2Date
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/obj/Debug/net9.0/SistemaGestionTramites.Application.dll
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/obj/Debug/net9.0/refint/SistemaGestionTramites.Application.dll
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/obj/Debug/net9.0/SistemaGestionTramites.Application.pdb
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/obj/Debug/net9.0/ref/SistemaGestionTramites.Application.dll
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/bin/Debug/net9.0/SistemaGestionTramites.Infrastructure.dll
+/home/junior/Descargas/SEguimiento curricular/SistemaGestionTramites.Application/bin/Debug/net9.0/SistemaGestionTramites.Infrastructure.pdb
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\bin\Debug\net9.0\SistemaGestionTramites.Application.deps.json
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\bin\Debug\net9.0\SistemaGestionTramites.Application.dll
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\bin\Debug\net9.0\SistemaGestionTramites.Application.pdb
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\bin\Debug\net9.0\SistemaGestionTramites.Domain.dll
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\bin\Debug\net9.0\SistemaGestionTramites.Infrastructure.dll
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\bin\Debug\net9.0\SistemaGestionTramites.Domain.pdb
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\bin\Debug\net9.0\SistemaGestionTramites.Infrastructure.pdb
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\obj\Debug\net9.0\SistemaGestionTramites.Application.csproj.AssemblyReference.cache
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\obj\Debug\net9.0\SistemaGestionTramites.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\obj\Debug\net9.0\SistemaGestionTramites.Application.AssemblyInfoInputs.cache
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\obj\Debug\net9.0\SistemaGestionTramites.Application.AssemblyInfo.cs
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\obj\Debug\net9.0\SistemaGestionTramites.Application.csproj.CoreCompileInputs.cache
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\obj\Debug\net9.0\SistemaGestionTramites.Application.sourcelink.json
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\obj\Debug\net9.0\SistemaG.B0B084BC.Up2Date
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\obj\Debug\net9.0\SistemaGestionTramites.Application.dll
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\obj\Debug\net9.0\refint\SistemaGestionTramites.Application.dll
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\obj\Debug\net9.0\SistemaGestionTramites.Application.pdb
+C:\Users\cater\Downloads\SEguimiento curricular\SEguimiento curricular\SistemaGestionTramites.Application\obj\Debug\net9.0\ref\SistemaGestionTramites.Application.dll
