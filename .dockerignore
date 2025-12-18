@@ -1,0 +1,72 @@
+# ========================================
+# .dockerignore - Archivos a excluir del contexto de Docker
+# ========================================
+
+# Directorios de compilación
+**/bin/
+**/obj/
+**/out/
+**/publish/
+
+# Proyecto de Tests (no necesario en producción)
+**/*.Tests/
+
+# Directorios de Visual Studio
+**/.vs/
+**/.vscode/
+**/TestResults/
+**/*.user
+**/*.suo
+**/*.cache
+**/.dtbcache.v2
+**/.futdcache.v2
+
+# Archivos de NuGet
+**/*.nupkg
+**/*.snupkg
+**/packages/
+**/.nuget/
+
+# Archivos de logs
+**/logs/
+**/*.log
+**/*.txt
+
+# Archivos temporales
+**/tmp/
+**/temp/
+**/.tmp/
+
+# Archivos de SQL (scripts de desarrollo)
+**/*.sql
+
+# Archivos de configuración local (se usan variables de entorno en producción)
+**/appsettings.Development.json
+**/launchSettings.json
+
+# Archivos de Git
+**/.git/
+**/.gitignore
+**/.gitattributes
+
+# GitHub Actions
+.github/
+
+# Documentación
+**/README*.md
+**/*.md
+**/*.http
+
+# Node modules (frontend si hay)
+**/node_modules/
+
+# Archivos de Docker
+**/Dockerfile*
+**/docker-compose*
+**/.dockerignore
+
+# Storage local (se usa cloud storage en producción)
+**/storage/
+
+# Scripts de bash
+**/*.sh
